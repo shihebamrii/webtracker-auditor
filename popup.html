@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTracker Auditor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="title-area">
+        <span class="live-dot"></span>
+        <h1>Tracker Auditor</h1>
+      </div>
+      <span id="site-host" class="site-host">scanning...</span>
+    </header>
+
+    <!-- Main Analysis Card -->
+    <section class="analysis-card">
+      <div class="grade-container">
+        <div id="grade-circle" class="grade-circle grade-a">
+          <span id="privacy-grade">A</span>
+        </div>
+        <div class="grade-meta">
+          <span class="meta-title">Privacy Level</span>
+          <span id="grade-label" class="meta-desc">Excellent</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Panel -->
+    <section class="stats-grid">
+      <div class="stat-box">
+        <span class="stat-label">Trackers</span>
+        <span id="tracker-count" class="stat-value text-cyan">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Cookies</span>
+        <span id="cookie-count" class="stat-value text-purple">0</span>
+      </div>
+    </section>
+
+    <!-- Cookie breakdown -->
+    <section class="cookie-breakdown">
+      <div class="cookie-bar-container">
+        <div id="cookie-bar-1st" class="cookie-bar-segment first-party" style="width: 50%"></div>
+        <div id="cookie-bar-3rd" class="cookie-bar-segment third-party" style="width: 50%"></div>
+      </div>
+      <div class="cookie-legend">
+        <span>First-party: <strong id="cookie-1st-count">0</strong></span>
+        <span>Third-party: <strong id="cookie-3rd-count">0</strong></span>
+      </div>
+    </section>
+
+    <!-- Detailed List -->
+    <section class="details-section">
+      <h3 class="section-title">Detected Trackers</h3>
+      <div id="trackers-list" class="trackers-list">
+        <div class="empty-state">
+          <span class="shield-icon">🛡️</span>
+          <p>No trackers detected on this site.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>Zero-Knowledge Audit</span>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

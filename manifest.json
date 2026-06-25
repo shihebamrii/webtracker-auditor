@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "WebTracker Auditor",
+  "version": "1.0.0",
+  "description": "Inspects cookies and third-party scripts to analyze website tracking behavior in real-time.",
+  "permissions": [
+    "webRequest",
+    "cookies",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
